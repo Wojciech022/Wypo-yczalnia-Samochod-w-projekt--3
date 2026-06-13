@@ -1,0 +1,33 @@
+Pojazd: (abstrakcja)
+1. ID
+2. marka
+3. model
+4. cena za dzień
+5. dostępność
+
+Dziedziczą po pojazd:
+
+1. Samochód - liczba drzwi
+2. Rower - informacje o koszyku
+3. Hulajnoga - poziom naładowania baterii
+4. klient - przechowuje dane klienta: 
+- ID
+- imie
+- nazwisko
+- historia_wypożyczeń
+5. wypożyczenie - przechowuje:
+-id wypożyczenia
+-klienta
+-pojazd
+-date wypożyczenia
+6.manager_wypożyczeń:
+-dodawanie lub usuwanie pojazdów
+-sprawdzanie aktualnego stanu pojazdów
+-historia
+ 
+Tablica funkcjonalności:
+1.Dodawanie pojazdu
+2.Lista pojazdów(dostępność)
+3.rejestrowanie klienta
+4.zwracanie pojazdów
+5.historia wypożyczeń 
